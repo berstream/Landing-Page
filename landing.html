@@ -498,6 +498,19 @@ const SYSTEMS = [
     },
     url:'https://wfdc-pickcheck.web.app/',
   },
+  {
+    no:'10', icon:'chart', color:['#0E7C6B','#36c9a3'], site:'WFDC', type:'ops', status:'dev',
+    nameEn:'Productivity Dashboard',
+    name:{ th:'แดชบอร์ด Productivity รายชั่วโมง', en:'Hourly productivity dashboard', mm:'တစ်နာရီချင်း Productivity Dashboard' },
+    desc:{
+      th:'กรอกผลงานแต่ละแผนกทุกชั่วโมง แล้วดู Productivity ต่อชั่วโมงแบบ Live พร้อมโหมดแสดงบนจอทีวี',
+      en:'Enter each team\'s output every hour and watch live productivity per hour, with a TV display mode.',
+      mm:'ဌာနတစ်ခုချင်း၏ လုပ်ငန်းရလဒ်ကို နာရီတိုင်း ထည့်သွင်းပြီး တစ်နာရီချင်း Productivity ကို Live ကြည့်ရှုနိုင်သည် — TV ပြသမုဒ် ပါဝင်သည်'
+    },
+    url:'https://wfdc-dbinput.web.app/dashboard',
+    ribbonText:'Beta Test', statusText:'Beta Test', tone:'green',
+    notes:[ { tone:'green', th:'Beta Test', en:'Beta Test', mm:'Beta Test' } ],
+  },
 ];
 
 /* =====================================================
@@ -820,6 +833,7 @@ const T = {
 };
 
 const ICONS = {
+  chart:'<path d="M3.5 20.5h17"/><path d="M6 17v-5M10.5 17V8M15 17v-7M19.5 17V5"/>',
   scan:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9v6M10.5 9v6M13 9v6M16.5 9v3"/>',
   ticket:'<path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h11A2.5 2.5 0 0 1 20 8.5v1.75a1.75 1.75 0 0 0 0 3.5v1.75A2.5 2.5 0 0 1 17.5 18h-11A2.5 2.5 0 0 1 4 15.5v-1.75a1.75 1.75 0 0 0 0-3.5V8.5Z"/><path d="M10 6v12" stroke-dasharray="1.6 2.4"/>',
   box:'<path d="M3.5 8 12 3.5 20.5 8 12 12.5 3.5 8Z"/><path d="M3.5 8v8L12 20.5l8.5-4.5V8"/><path d="M12 12.5V20.5"/>',
